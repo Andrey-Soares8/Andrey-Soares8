@@ -16,7 +16,7 @@ Antes de focar em defesa, passei por segurança ofensiva com Hack The Box e Port
 
 [CyberDefenders: Web Investigation](https://github.com/Andrey-Soares8/blue-team-labs/tree/main/cyberdefenders/web-investigation). A partir de um único PCAP, reconstruí uma invasão completa a uma loja online: SQL Injection automatizada com sqlmap, vazamento da tabela de clientes, descoberta do painel administrativo, login com senha fraca e upload de um web shell com reverse shell na porta 443.
 
-### Formação e certificações
+### Certificações
 
 - TryHackMe SOC Level 1 (2026)
 - TryHackMe Pentest+ (2026)
