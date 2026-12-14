@@ -1,51 +1,64 @@
+<div align="center">
+
 # Andrey Soares
 
-Analista de segurança em formação, com foco em **SOC e Blue Team**. Documento cada lab que resolvo com o raciocínio completo: o que testei, onde errei e como corrigi, até a regra de detecção e a mitigação.
+### SOC Analyst em formação · Blue Team · DFIR
 
-São Paulo, Brasil · Buscando vaga de **SOC Analyst L1 / Security Analyst Jr**
+Investigo incidentes em labs e documento tudo: o que testei, onde errei, como corrigi e qual regra detectaria o ataque.
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-andreysoares8-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/andreysoares8/)
+![Local](https://img.shields.io/badge/São_Paulo-Brasil-2b3137?style=for-the-badge)
+![Status](https://img.shields.io/badge/buscando-SOC_L1_|_Security_Analyst_Jr-2ea44f?style=for-the-badge)
 
-## Números
-
-| Área | Labs documentados | Onde |
-|---|---:|---|
-| Blue Team / DFIR | 9 | [blue-team-labs](https://github.com/Andrey-Soares8/blue-team-labs) |
-| Hack The Box (Machines e Starting Point) | 20 | [HackTheBox](https://github.com/Andrey-Soares8/HackTheBox) |
-| Segurança web (PortSwigger Academy) | 28 | [web-security-labs](https://github.com/Andrey-Soares8/web-security-labs) |
-
-## Certificações
-
-- TryHackMe SOC Level 1 (2026)
-- TryHackMe Pentest+ (2026)
-- Google Cybersecurity Professional Certificate
-
-## Ferramentas
-
-**Defesa e análise:** Wireshark • Sysmon • Windows Event Logs • Sigma • Splunk • Registry Explorer • CyberChef
-
-**Ofensiva (para entender o atacante):** Burp Suite • Nmap • sqlmap • ffuf • gobuster • Impacket • Metasploit
-
-**Base:** Linux • Windows • Redes (TCP/IP, DNS, HTTP, SMB) • Python • Bash • Git
+</div>
 
 ---
 
-## Projetos em destaque
+### Em números
 
-### [Blue Team Labs](https://github.com/Andrey-Soares8/blue-team-labs)
-Investigações de DFIR e SOC: análise de PCAP, logs do Windows, Sysmon, Active Directory (Kerberoasting, LLMNR) e engenharia de detecção com Sigma. Inclui CyberDefenders e Hack The Box Sherlocks.
+<div align="center">
 
-### [HackTheBox](https://github.com/Andrey-Soares8/HackTheBox)
-20 máquinas e 8 Sherlocks, de Starting Point a Medium, incluindo Active Directory até Domain Admin (Support).
+[![Blue Team](https://img.shields.io/badge/Blue_Team_%2F_DFIR-9_labs-0a66c2?style=for-the-badge)](https://github.com/Andrey-Soares8/blue-team-labs)
+[![Hack The Box](https://img.shields.io/badge/Hack_The_Box-20_máquinas_%2B_8_Sherlocks-9fef00?style=for-the-badge&logo=hackthebox&logoColor=black&labelColor=111927)](https://github.com/Andrey-Soares8/HackTheBox)
+[![PortSwigger](https://img.shields.io/badge/PortSwigger-28_labs-ff6633?style=for-the-badge)](https://github.com/Andrey-Soares8/web-security-labs)
 
-### [Web Security Labs](https://github.com/Andrey-Soares8/web-security-labs)
-28 labs da PortSwigger: SQL Injection, XSS, autenticação, controle de acesso, SSRF, XXE e upload de arquivos, sempre com impacto e mitigação.
+</div>
 
-### [DNS Scanner Pro](https://github.com/Andrey-Soares8/DNS-Scanner-Pro)
-Ferramenta gráfica em Python para enumeração autorizada de subdomínios via DNS, com threads, validação de entrada e exportação CSV/TXT.
+### Certificações
+
+![TryHackMe SOC Level 1](https://img.shields.io/badge/TryHackMe-SOC_Level_1-c11111?style=flat-square&logo=tryhackme&logoColor=white)
+![TryHackMe Pentest+](https://img.shields.io/badge/TryHackMe-Pentest+-c11111?style=flat-square&logo=tryhackme&logoColor=white)
+![Google Cybersecurity](https://img.shields.io/badge/Google-Cybersecurity_Certificate-4285F4?style=flat-square&logo=google&logoColor=white)
+
+### Ferramentas
+
+**Defesa e análise**
+
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
+![Sysmon](https://img.shields.io/badge/Sysmon-0078D4?style=flat-square)
+![Windows Event Logs](https://img.shields.io/badge/Windows_Event_Logs-0078D4?style=flat-square)
+![Sigma](https://img.shields.io/badge/Sigma-5a3e85?style=flat-square)
+![CyberChef](https://img.shields.io/badge/CyberChef-3f7d20?style=flat-square)
+
+**Ofensiva, para entender o atacante**
+
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-2b3137?style=flat-square)
+![sqlmap](https://img.shields.io/badge/sqlmap-2b3137?style=flat-square)
+![Impacket](https://img.shields.io/badge/Impacket-2b3137?style=flat-square)
+
+**Base**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Redes](https://img.shields.io/badge/Redes-TCP%2FIP_·_DNS_·_HTTP_·_SMB-2b3137?style=flat-square)
 
 ---
 
-## Contato
+### Último writeup
 
-LinkedIn: [andreysoares8](https://www.linkedin.com/in/andreysoares8/) · GitHub: [@Andrey-Soares8](https://github.com/Andrey-Soares8)
+**[CyberDefenders: Web Investigation](https://github.com/Andrey-Soares8/blue-team-labs/tree/main/cyberdefenders/web-investigation)**: a partir de um PCAP, reconstruí uma invasão completa, de SQL Injection com sqlmap até o upload de um web shell com reverse shell na porta 443.
