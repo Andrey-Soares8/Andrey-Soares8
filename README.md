@@ -1,80 +1,51 @@
-# 👋 Olá! Eu sou o Andrey Soares
+# Andrey Soares
 
-Estudante de Cybersecurity com foco em segurança web, análise de vulnerabilidades e automação com Python.
+Analista de segurança em formação, com foco em **SOC e Blue Team**. Documento cada lab que resolvo com o raciocínio completo: o que testei, onde errei e como corrigi, até a regra de detecção e a mitigação.
 
-## 🎯 Foco atual
+São Paulo, Brasil · Buscando vaga de **SOC Analyst L1 / Security Analyst Jr**
 
-* Web Security
-* SQL Injection
-* XSS
-* Authentication Vulnerabilities
-* Information Disclosure
-* Reconhecimento e enumeração
-* Automação com Python
+---
 
-## 🧰 Tecnologias e Ferramentas
+## Números
 
-**Linguagens**
+| Área | Labs documentados | Onde |
+|---|---:|---|
+| Blue Team / DFIR | 9 | [blue-team-labs](https://github.com/Andrey-Soares8/blue-team-labs) |
+| Hack The Box (Machines e Starting Point) | 20 | [HackTheBox](https://github.com/Andrey-Soares8/HackTheBox) |
+| Segurança web (PortSwigger Academy) | 28 | [web-security-labs](https://github.com/Andrey-Soares8/web-security-labs) |
 
-* Python
-* JavaScript
-* Bash
+## Certificações
 
-**Segurança**
+- TryHackMe SOC Level 1 (2026)
+- TryHackMe Pentest+ (2026)
+- Google Cybersecurity Professional Certificate
 
-* Burp Suite
-* Wireshark
-* Nmap
-* Metasploit
-* PortSwigger Web Security Academy
+## Ferramentas
 
-**Sistemas**
+**Defesa e análise:** Wireshark • Sysmon • Windows Event Logs • Sigma • Splunk • Registry Explorer • CyberChef
 
-* Linux
-* Windows
+**Ofensiva (para entender o atacante):** Burp Suite • Nmap • sqlmap • ffuf • gobuster • Impacket • Metasploit
 
-**Versionamento**
+**Base:** Linux • Windows • Redes (TCP/IP, DNS, HTTP, SMB) • Python • Bash • Git
 
-* Git
-* GitHub
+---
 
-## 🚀 Projetos em Destaque
+## Projetos em destaque
 
-### 🔹 Web Security Labs
+### [Blue Team Labs](https://github.com/Andrey-Soares8/blue-team-labs)
+Investigações de DFIR e SOC: análise de PCAP, logs do Windows, Sysmon, Active Directory (Kerberoasting, LLMNR) e engenharia de detecção com Sigma. Inclui CyberDefenders e Hack The Box Sherlocks.
 
-Documentação prática de laboratórios da PortSwigger Web Security Academy, com foco em metodologia, payloads, requisições HTTP, impacto e mitigação.
+### [HackTheBox](https://github.com/Andrey-Soares8/HackTheBox)
+20 máquinas e 8 Sherlocks, de Starting Point a Medium, incluindo Active Directory até Domain Admin (Support).
 
-Principais tópicos:
+### [Web Security Labs](https://github.com/Andrey-Soares8/web-security-labs)
+28 labs da PortSwigger: SQL Injection, XSS, autenticação, controle de acesso, SSRF, XXE e upload de arquivos, sempre com impacto e mitigação.
 
-* SQL Injection
-* XSS
-* Authentication flaws
-* Information Disclosure
-* Segurança em aplicações web
+### [DNS Scanner Pro](https://github.com/Andrey-Soares8/DNS-Scanner-Pro)
+Ferramenta gráfica em Python para enumeração autorizada de subdomínios via DNS, com threads, validação de entrada e exportação CSV/TXT.
 
-### 🔹 DNS Scanner Pro
+---
 
-Ferramenta gráfica em Python para enumeração autorizada de subdomínios via DNS usando wordlists, threads, validação de entrada e exportação de resultados.
+## Contato
 
-Conceitos aplicados:
-
-* DNS resolution
-* Subdomain enumeration
-* ThreadPoolExecutor
-* Tkinter
-* Logging
-* Exportação CSV/TXT
-
-## 📌 Objetivo
-
-Construir experiência prática em cybersecurity através de:
-
-* Labs hands-on
-* Desenvolvimento de ferramentas
-* Documentação técnica
-* Automação de tarefas
-* Projetos reais para portfólio
-
-## 📫 Contato
-
-GitHub: https://github.com/Andrey-Soares8
+LinkedIn: [andreysoares8](https://www.linkedin.com/in/andreysoares8/) · GitHub: [@Andrey-Soares8](https://github.com/Andrey-Soares8)
