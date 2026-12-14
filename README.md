@@ -17,6 +17,7 @@ Estou me preparando para atuar como analista de SOC. Meu estudo é prático: res
 
 - 🔍 **Foco atual:** análise de tráfego, logs do Windows, Sysmon e ataques a Active Directory
 - 🧠 **Base ofensiva:** Hack The Box e PortSwigger, para entender o rastro que o atacante deixa
+- 💼 **Buscando:** minha primeira vaga como SOC Analyst L1 ou Security Analyst Jr
 - 📍 **Local:** São Paulo, Brasil
 - 📫 **Contato:** [LinkedIn](https://www.linkedin.com/in/andreysoares8/)
 
