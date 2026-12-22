@@ -27,8 +27,8 @@ Estou me preparando para atuar como analista de SOC. Meu estudo é prático: res
   <tr>
     <td align="center" width="33%">
       <a href="https://github.com/Andrey-Soares8/blue-team-labs"><b>blue-team-labs</b></a><br>
-      <sub>9 investigações de SOC e DFIR</sub><br>
-      <sub>CyberDefenders · HTB Sherlocks</sub>
+      <sub>10 investigações de SOC e DFIR</sub><br>
+      <sub>Home Lab · CyberDefenders · HTB Sherlocks</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/Andrey-Soares8/HackTheBox"><b>HackTheBox</b></a><br>
@@ -45,7 +45,7 @@ Estou me preparando para atuar como analista de SOC. Meu estudo é prático: res
 
 ### 📝 Último writeup
 
-**[CyberDefenders: Web Investigation](https://github.com/Andrey-Soares8/blue-team-labs/tree/main/cyberdefenders/web-investigation)**<br>
+**[CyberDefenders: Web Investigation](https://github.com/Andrey-Soares8/blue-team-labs/blob/main/CyberDefenders/1.Web_Investigation.md)**<br>
 A partir de um único PCAP, reconstruí uma invasão completa: SQL Injection com sqlmap, vazamento da tabela de clientes, descoberta do painel admin, login com senha fraca e upload de um web shell com reverse shell na porta 443.
 
 ### 🎓 Certificações
