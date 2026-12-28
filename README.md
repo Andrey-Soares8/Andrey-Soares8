@@ -58,7 +58,7 @@ A partir de um único PCAP, reconstruí uma invasão completa: SQL Injection com
 
 <img src="https://skillicons.dev/icons?i=linux,windows,kali,python,bash,git,github,vscode&perline=8" alt="Tecnologias" />
 
-- **Defesa e análise:** Wireshark · Splunk · Sysmon · Windows Event Logs · Sigma · CyberChef
+- **Defesa e análise:** Wazuh · Wireshark · Splunk · Sysmon · Windows Event Logs · Sigma · CyberChef
 - **Ofensiva:** Burp Suite · Nmap · sqlmap · Impacket
 
 <div align="center">
