@@ -27,7 +27,7 @@ Estou me preparando para atuar como analista de SOC. Meu estudo é prático: res
   <tr>
     <td align="center" width="33%">
       <a href="https://github.com/Andrey-Soares8/blue-team-labs"><b>blue-team-labs</b></a><br>
-      <sub>11 investigações de SOC e DFIR</sub><br>
+      <sub>12 investigações de SOC e DFIR</sub><br>
       <sub>Home Lab · CyberDefenders · HTB Sherlocks</sub>
     </td>
     <td align="center" width="33%">
@@ -45,8 +45,8 @@ Estou me preparando para atuar como analista de SOC. Meu estudo é prático: res
 
 ### 📝 Último writeup
 
-**[Home Lab: Wazuh, regra 60204](https://github.com/Andrey-Soares8/blue-team-labs/blob/main/Home-Lab/2.Wazuh_Regra_60204.md)**<br>
-Simulei 9 senhas erradas seguidas da certa na minha VM Windows e acompanhei tudo no Wazuh. A regra de correlação disparou na 8ª falha, com nível 10, mas o acesso que veio depois gerou só um alerta de nível 3.
+**[Home Lab: Wazuh, regra própria 100101](https://github.com/Andrey-Soares8/blue-team-labs/blob/main/Home-Lab/3.Wazuh_Regra_Falhas_e_Sucesso.md)**<br>
+Criei uma regra de correlação no Wazuh que alerta quando várias falhas de logon são seguidas de um acesso com sucesso na mesma conta. Ela disparou com nível 12 no ataque simulado e não disparou no teste de logon normal.
 
 ### 🎓 Certificações
 
